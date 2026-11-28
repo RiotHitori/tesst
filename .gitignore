@@ -1,0 +1,6 @@
+/target/
+**/*.rs.bk
+.env
+.DS_Store
+bridge-server/node_modules/
+*.zip
